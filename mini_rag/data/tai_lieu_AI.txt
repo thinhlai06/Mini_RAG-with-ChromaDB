@@ -1,0 +1,108 @@
+Machine Learning và Trí Tuệ Nhân Tạo
+
+Machine Learning (Học máy) là một nhánh của trí tuệ nhân tạo (AI) cho phép máy tính học hỏi từ dữ liệu mà không cần được lập trình cụ thể. Thay vì tuân theo các quy tắc cứng nhắc, hệ thống machine learning có thể tự động cải thiện hiệu suất thông qua kinh nghiệm.
+
+Các loại Machine Learning chính:
+
+1. Supervised Learning (Học có giám sát)
+Trong supervised learning, mô hình được huấn luyện trên dữ liệu có nhãn. Nghĩa là mỗi mẫu dữ liệu đầu vào đều có kết quả mong muốn tương ứng. Ví dụ: phân loại email spam/không spam, dự đoán giá nhà.
+
+2. Unsupervised Learning (Học không giám sát)
+Unsupervised learning làm việc với dữ liệu không có nhãn. Mô hình tự tìm ra các patterns và cấu trúc trong dữ liệu. Ví dụ: phân nhóm khách hàng, giảm chiều dữ liệu.
+
+3. Reinforcement Learning (Học tăng cường)
+Trong reinforcement learning, agent học cách đưa ra quyết định bằng cách tương tác với môi trường. Agent nhận reward khi thực hiện hành động đúng và penalty khi sai. Ví dụ: huấn luyện robot, chơi game.
+
+Deep Learning và Neural Networks
+
+Deep Learning là một phương pháp machine learning sử dụng mạng neural nhân tạo với nhiều lớp (deep neural networks). Kiến trúc này lấy cảm hứng từ cách hoạt động của não người.
+
+Neural networks cơ bản bao gồm:
+- Input layer: Nhận dữ liệu đầu vào
+- Hidden layers: Xử lý và trích xuất features
+- Output layer: Đưa ra kết quả cuối cùng
+
+Deep learning đặc biệt hiệu quả trong:
+- Computer Vision: nhận dạng hình ảnh, phát hiện đối tượng
+- Natural Language Processing: dịch máy, chatbot, sentiment analysis
+- Speech Recognition: chuyển giọng nói thành text
+
+Các kiến trúc Deep Learning phổ biến:
+- CNN (Convolutional Neural Networks): Chuyên dùng cho xử lý ảnh
+- RNN (Recurrent Neural Networks): Xử lý dữ liệu tuần tự
+- Transformer: Kiến trúc hiện đại cho NLP (GPT, BERT)
+
+Natural Language Processing (NLP)
+
+NLP là lĩnh vực giúp máy tính hiểu, diễn giải và tạo ra ngôn ngữ tự nhiên của con người. Các ứng dụng NLP bao gồm:
+
+- Text Classification: Phân loại văn bản theo chủ đề, sentiment
+- Named Entity Recognition: Nhận diện tên người, địa điểm, tổ chức
+- Machine Translation: Dịch tự động giữa các ngôn ngữ
+- Question Answering: Trả lời câu hỏi dựa trên văn bản
+- Text Summarization: Tóm tắt văn bản dài
+
+RAG (Retrieval-Augmented Generation)
+
+RAG là kỹ thuật kết hợp giữa retrieval (truy xuất thông tin) và generation (sinh văn bản). Quy trình RAG:
+
+1. Retrieval Phase: Tìm kiếm thông tin liên quan từ knowledge base
+   - Sử dụng vector embeddings để tìm kiếm ngữ nghĩa
+   - Truy vấn database chứa tài liệu đã được index
+
+2. Generation Phase: Sử dụng LLM để sinh câu trả lời
+   - LLM nhận context từ retrieval phase
+   - Tạo câu trả lời dựa trên thông tin đã tìm được
+   - Giảm hallucination nhờ có nguồn thông tin cụ thể
+
+Ưu điểm của RAG:
+- Cập nhật kiến thức dễ dàng (chỉ cần thêm vào database)
+- Giảm hallucination của LLM
+- Có thể truy xuất nguồn thông tin
+- Tiết kiệm chi phí so với fine-tuning model
+
+Vector Embeddings và Semantic Search
+
+Embeddings là cách biểu diễn text dưới dạng vectors (mảng số). Các text có nghĩa tương tự sẽ có vectors gần nhau trong không gian vector.
+
+Ứng dụng của embeddings:
+- Semantic search: Tìm kiếm theo nghĩa, không chỉ keyword
+- Recommendation systems: Gợi ý sản phẩm, nội dung tương tự
+- Clustering: Nhóm các documents có chủ đề liên quan
+
+Vector databases phổ biến:
+- ChromaDB: Lightweight, dễ sử dụng cho local development
+- Pinecone: Cloud-based, scalable
+- Weaviate: Open-source, hỗ trợ multimodal
+- Qdrant: Hiệu năng cao, viết bằng Rust
+
+Transformer và Large Language Models
+
+Transformer là kiến trúc deep learning cách mạng hóa NLP. Các thành phần chính:
+
+- Self-Attention Mechanism: Cho phép model "chú ý" đến các phần khác nhau của input
+- Positional Encoding: Mã hóa vị trí của từ trong câu
+- Feed-forward Networks: Xử lý thông tin từ attention layer
+
+Large Language Models (LLMs) dựa trên Transformer:
+- GPT (Generative Pre-trained Transformer): OpenAI
+- BERT (Bidirectional Encoder Representations): Google
+- T5 (Text-to-Text Transfer Transformer): Google
+- LLaMA: Meta
+- Claude: Anthropic
+
+LLMs được huấn luyện trên corpus khổng lồ và có khả năng:
+- Hiểu ngữ cảnh phức tạp
+- Sinh text tự nhiên
+- Thực hiện nhiều tác vụ NLP khác nhau
+- Few-shot và zero-shot learning
+
+Kết luận
+
+Machine Learning và AI đang phát triển nhanh chóng với nhiều ứng dụng thực tế. Từ computer vision đến NLP, từ recommendation systems đến autonomous vehicles, AI đang thay đổi cách chúng ta sống và làm việc.
+
+Các xu hướng tương lai:
+- Multimodal AI: Kết hợp text, image, audio
+- Efficient AI: Models nhỏ hơn nhưng hiệu quả
+- Responsible AI: Đạo đức, công bằng, minh bạch
+- AI Agents: Tự động hóa các tác vụ phức tạp
